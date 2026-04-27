@@ -1,0 +1,19 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor files
+.vscode/
+.idea/
+
+# Local env files
+.env
+.env.local
+
+# Dependency directories (though usually handled in subfolders)
+node_modules/
+
+# Build directories
+dist/
+build/
+generated/
